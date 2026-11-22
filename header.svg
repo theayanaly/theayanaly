@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-label="Ayan Ali, DevOps and Cloud Enthusiast">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+<stop offset="0" stop-color="#2563eb"><animate attributeName="stop-color" values="#2563eb;#7c3aed;#2563eb" dur="8s" repeatCount="indefinite"/></stop>
+<stop offset="1" stop-color="#ec4899"><animate attributeName="stop-color" values="#ec4899;#2563eb;#ec4899" dur="8s" repeatCount="indefinite"/></stop>
+</linearGradient>
+<style>
+.t{font-family:'Segoe UI',Arial,sans-serif;fill:#fff;text-anchor:middle}
+.w1{animation:mv 9s linear infinite}.w2{animation:mv 14s linear infinite reverse}
+@keyframes mv{from{transform:translateX(0)}to{transform:translateX(-900px)}}
+.r{opacity:0;animation:cy 8s infinite}
+@keyframes cy{0%{opacity:0;transform:translateY(8px)}6%,22%{opacity:1;transform:translateY(0)}28%,100%{opacity:0}}
+.n{animation:pop 1.2s ease-out both}
+@keyframes pop{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+</style>
+</defs>
+<rect width="900" height="240" fill="url(#g)"/>
+<g class="w2" opacity=".18"><path fill="#fff" d="M0,150 C150,110 300,190 450,150 C600,110 750,190 900,150 C1050,110 1200,190 1350,150 C1500,110 1650,190 1800,150 V240 H0 Z"/></g>
+<g class="w1" opacity=".22"><path fill="#fff" d="M0,185 C150,145 300,225 450,185 C600,145 750,225 900,185 C1050,145 1200,225 1350,185 C1500,145 1650,225 1800,185 V240 H0 Z"/></g>
+<text class="t n" x="450" y="92" font-size="54" font-weight="700">Ayan Ali</text>
+<text class="t n" x="450" y="128" font-size="20" style="animation-delay:.3s">DevOps &amp; Cloud Enthusiast</text>
+<text class="t r" x="450" y="170" font-size="18">I work with Git</text>
+<text class="t r" x="450" y="170" font-size="18" style="animation-delay:2s">I work with Docker</text>
+<text class="t r" x="450" y="170" font-size="18" style="animation-delay:4s">I work with Kubernetes</text>
+<text class="t r" x="450" y="170" font-size="18" style="animation-delay:6s">I work with CI/CD pipelines</text>
+</svg>
