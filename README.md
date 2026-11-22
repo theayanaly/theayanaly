@@ -11,7 +11,7 @@
 
 </div>
 
-## 👋 Hi, I'm Ayan
+## 👋 Hi, this is me Ayan
 
 I'm a DevOps and cloud enthusiast from **Gilgit-Baltistan, Pakistan**. I like building automated, reliable software delivery, and I'm learning something new every day.
 
@@ -19,20 +19,6 @@ I'm a DevOps and cloud enthusiast from **Gilgit-Baltistan, Pakistan**. I like bu
 - 🚀 Goal: make every deployment fast, safe and repeatable
 - 🌱 Currently learning: container orchestration and pipeline automation
 
-## ⚙️ How I ship code
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/theayanaly/theayanaly/main/pipeline.svg" alt="Animated CI/CD pipeline" width="100%">
-</div>
-
-## 🖥️ A day in my terminal
-
-```bash
-$ kubectl get pods
-NAME        READY   STATUS    RESTARTS
-api-7d9f    1/1     Running   0
-web-5c2a    1/1     Running   0
-```
 
 ## 📊 GitHub stats
 
