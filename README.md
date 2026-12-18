@@ -19,6 +19,21 @@ I'm a DevOps and cloud enthusiast from **Gilgit-Baltistan, Pakistan**. I like bu
 - 🚀 Goal: make every deployment fast, safe and repeatable
 - 🌱 Currently learning: container orchestration and pipeline automation
 
+## 🛠️ Tech Stack & Tools
+
+<div align="center">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux" width="45" height="45" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" alt="Bash" width="45" height="45" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" width="45" height="45" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" width="45" height="45" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes" width="45" height="45" />
+<img src="https://api.iconify.design/lucide/network.svg" alt="Networking" width="45" height="45" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="45" height="45" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" width="45" height="45" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" width="45" height="45" />
+
+</div>
 
 ## 📊 GitHub stats
 
@@ -26,12 +41,4 @@ I'm a DevOps and cloud enthusiast from **Gilgit-Baltistan, Pakistan**. I like bu
 
 ![Ayan's GitHub stats](https://github-readme-stats.vercel.app/api?username=theayanaly&show_icons=true&hide_border=true&title_color=2563eb&icon_color=ec4899&text_color=5a6684&bg_color=00000000)
 
-</div>
-
-## 📫 Let's connect
-
-<a href="https://github.com/theayanaly"><img src="https://img.shields.io/badge/GitHub-theayanaly-2563eb?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-
-<div align="center">
-<sub>Built with Git, Docker, Kubernetes and a lot of curiosity.</sub>
 </div>
