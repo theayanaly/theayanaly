@@ -33,12 +33,44 @@ I'm a DevOps and cloud enthusiast from **Gilgit-Baltistan, Pakistan**. I like bu
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" width="45" height="45" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" width="45" height="45" />
 
-</div>
+<div align="center">
+
+ 
+
+<img src="https://raw.githubusercontent.com/theayanaly/theayanaly/main/header.svg" alt="Ayan Ali, DevOps and Cloud Enthusiast" width="100%">
+
+ 
+
+<br>
+
+ 
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+
+![CI/CD](https://img.shields.io/badge/CI%2FCD-ec4899?style=for-the-badge&logo=githubactions&logoColor=white)
+
+ 
+
+ 
+
+ 
 
 ## 📊 GitHub stats
 
+ 
+
 <div align="center">
+
+ 
 
 ![Ayan's GitHub stats](https://github-readme-stats.vercel.app/api?username=theayanaly&show_icons=true&hide_border=true&title_color=2563eb&icon_color=ec4899&text_color=5a6684&bg_color=00000000)
 
+ 
+
 </div>
+
+ 
