@@ -21,7 +21,8 @@
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-## Welcome To My Profile
+<h1 align="center">Greetings</h1>
+
 
 I'm **Ayan Ali**, a DevOps and cloud enthusiast, I turn slow, manual, error-prone deployments into fast, safe and repeatable ones, and I learn something new every single day.
 
@@ -39,7 +40,7 @@ I'm **Ayan Ali**, a DevOps and cloud enthusiast, I turn slow, manual, error-pron
 
 </div>
 
-[![Ayan's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=theayanaly&bg_color=00000000&color=5a6684&line=2563eb&point=ec4899&area=true&hide_border=true)](https://github.com/theayanaly)
+
 
 </div>
 
