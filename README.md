@@ -54,8 +54,6 @@ I'm **Ayan Ali**, a DevOps and cloud enthusiast, I turn slow, manual, error-pron
 
 <br><br>
 
-<img src="assets/footer.svg" alt="Thanks for stopping by" width="100%">
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:ec4899&height=100&section=footer" width="100%" alt="">
 
 </div>
