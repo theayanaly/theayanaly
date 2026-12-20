@@ -1,28 +1,29 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Ayan Ali, DevOps and Cloud Enthusiast" width="100%">
+<img src="https://raw.githubusercontent.com/theayanaly/theayanaly/main/header.svg" alt="Ayan Ali, DevOps and Cloud Enthusiast" width="100%">
 
 <br>
 
+<!-- 1. Animated Typing Text -->
 <a href="https://github.com/theayanaly">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2563EB&center=true&vCenter=true&width=700&lines=DevOps+%26+Cloud+Enthusiast;Automating+CI%2FCD+Pipelines;Docker+%26+Kubernetes+Explorer;Turning+%22it+works+on+my+machine%22+into+%22it+works+everywhere%22" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=DevOps+%26+Cloud+Enthusiast;Automating+CI%2FCD+Pipelines;Docker+%26+Kubernetes+Explorer;Building+Reliable+Infrastructure" alt="Typing SVG" />
 </a>
 
-<br><br>
+<br>
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-ec4899?style=for-the-badge&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-ffffff?style=for-the-badge&logo=linux&logoColor=black)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-ec4899?style=for-the-badge&logo=githubactions&logoColor=white)
 
 </div>
 
+
 <img src="assets/divider.svg" width="100%" alt="">
 
-## 🌍 Welcome to my corner of the cloud
+## Welcome To My Profile
 
-I'm **Ayan Ali**, a DevOps and cloud enthusiast from **Gilgit-Baltistan, Pakistan**, a place where the mountains taught me patience and pipelines taught me automation. I turn slow, manual, error-prone deployments into fast, safe and repeatable ones, and I learn something new every single day.
+I'm **Ayan Ali**, a DevOps and cloud enthusiast, I turn slow, manual, error-prone deployments into fast, safe and repeatable ones, and I learn something new every single day.
 
 - 🔧 Hands-on with **Git, Docker, Kubernetes and GitHub Actions**
 - 🧪 Built a **3-tier app** (React, Node.js, MySQL) and shipped it to Kubernetes
