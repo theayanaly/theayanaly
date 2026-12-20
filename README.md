@@ -52,9 +52,3 @@ I'm **Ayan Ali**, a DevOps and cloud enthusiast, I turn slow, manual, error-pron
 
 [![GitHub](https://img.shields.io/badge/GitHub-theayanaly-2563eb?style=for-the-badge&logo=github&logoColor=white)](https://github.com/theayanaly)
 
-<br><br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:ec4899&height=100&section=footer" width="100%" alt="">
-
-</div>
-</div>
