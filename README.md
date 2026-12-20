@@ -31,7 +31,6 @@ I'm **Ayan Ali**, a DevOps and cloud enthusiast, I turn slow, manual, error-pron
 - 🎯 Goal: every deployment fast, safe and repeatable
 - 💬 Ask me about: Docker, Kubernetes basics, CI/CD pipelines, and debugging *"connection refused"* 😄
 
-> *"If you do something twice, automate it."*
 
 <img src="assets/divider.svg" width="100%" alt="">
 
@@ -65,17 +64,6 @@ I'm **Ayan Ali**, a DevOps and cloud enthusiast, I turn slow, manual, error-pron
 
 <br>
 
-| Layer | Technology | Notes |
-|---|---|---|
-| 🎨 Frontend | React | Exposed through a NodePort service |
-| ⚙️ Backend | Node.js, Express | REST API for login and signup |
-| 🗄️ Database | MySQL | Persistent storage with a PVC |
-| 🔁 CI | GitHub Actions | Syntax check, build, Docker image push |
-| ☸️ Runtime | Kubernetes (minikube) | Deployments and Services |
-
-```text
-git push  ->  GitHub Actions  ->  Docker Hub  ->  Kubernetes
-```
 
 👉 [**View the repository**](https://github.com/theayanaly/FULLSTACK)
 
