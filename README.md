@@ -9,6 +9,17 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=DevOps+%26+Cloud+Enthusiast;Automating+CI%2FCD+Pipelines;Docker+%26+Kubernetes+Explorer;Building+Reliable+Infrastructure" alt="Typing SVG" />
 </a>
 
+<div align="center">
+
+<img src="assets/header.svg" alt="Ayan Ali, DevOps and Cloud Enthusiast" width="100%">
+
+<br>
+
+<!-- 1. Animated Typing Text -->
+<a href="https://github.com/theayanaly">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=DevOps+%26+Cloud+Enthusiast;Automating+CI%2FCD+Pipelines;Docker+%26+Kubernetes+Explorer;Building+Reliable+Infrastructure" alt="Typing SVG" />
+</a>
+
 <br>
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -17,7 +28,6 @@
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-ec4899?style=for-the-badge&logo=githubactions&logoColor=white)
 
 </div>
-
 
 <img src="assets/divider.svg" width="100%" alt="">
 
@@ -31,71 +41,17 @@ I'm **Ayan Ali**, a DevOps and cloud enthusiast, I turn slow, manual, error-pron
 - 🎯 Goal: every deployment fast, safe and repeatable
 - 💬 Ask me about: Docker, Kubernetes basics, CI/CD pipelines, and debugging *"connection refused"* 😄
 
-
 <img src="assets/divider.svg" width="100%" alt="">
 
 ## 🛠️ Tech Stack & Tools
 
 <div align="center">
-
-<img src="assets/skills.svg" alt="Linux, Networking, Git, GitHub Actions, Docker, AWS, Kubernetes" width="100%">
-
-<br>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" alt="Bash" width="40" height="40" />
-&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" width="40" height="40" />
-&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" height="40" />
-&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="40" />
-&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" width="40" height="40" />
-
+<img src="assets/skills.svg" alt="Linux, Bash, Python, Git, Docker, GitHub Actions, AWS" width="100%">
 </div>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-## 📦 Featured Project: 3-Tier App on Kubernetes
-
 <div align="center">
-<img src="assets/project.svg" alt="Architecture: browser, React frontend, Node.js backend and MySQL on Kubernetes, with a GitHub Actions to Docker Hub pipeline" width="100%">
-</div>
-
-<br>
-
-
-👉 [**View the repository**](https://github.com/theayanaly/FULLSTACK)
-
-<img src="assets/divider.svg" width="100%" alt="">
-
-## 🗺️ Learning Roadmap
-
-<div align="center">
-<img src="assets/roadmap.svg" alt="Roadmap: Docker, CI/CD, Kubernetes, Networking, Linux, AWS, Terraform" width="100%">
-</div>
-
-<details>
-<summary><b>🔍 What I'm focused on right now</b></summary>
-
-<br>
-
-- **Networking:** IP addressing and subnetting, DNS and DHCP, TCP and UDP, routing and NAT, troubleshooting
-- **Linux:** file system and permissions, processes, services, shell scripting
-- **Kubernetes:** Deployments, Services, volumes and rollouts
-- **Pipelines:** from `git push` all the way to a running pod
-
-</details>
-
-<img src="assets/divider.svg" width="100%" alt="">
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Ayan's GitHub stats](https://github-readme-stats.vercel.app/api?username=theayanaly&show_icons=true&hide_border=true&title_color=2563eb&icon_color=ec4899&text_color=5a6684&bg_color=00000000)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=theayanaly&layout=compact&hide_border=true&title_color=2563eb&text_color=5a6684&bg_color=00000000)
 
 [![Ayan's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=theayanaly&bg_color=00000000&color=5a6684&line=2563eb&point=ec4899&area=true&hide_border=true)](https://github.com/theayanaly)
 
@@ -115,4 +71,5 @@ I'm **Ayan Ali**, a DevOps and cloud enthusiast, I turn slow, manual, error-pron
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:ec4899&height=100&section=footer" width="100%" alt="">
 
+</div>
 </div>
