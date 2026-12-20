@@ -26,9 +26,9 @@
 
 I'm **Ayan Ali**, a DevOps and cloud enthusiast, I turn slow, manual, error-prone deployments into fast, safe and repeatable ones, and I learn something new every single day.
 
-- 🔧 Hands-on with **Git, Docker, Kubernetes and GitHub Actions**
-- 🌱 Currently deepening: **Linux, networking fundamentals and container orchestration**
-- 🎯 Goal: every deployment fast, safe and repeatable
+- Hands-on with **Git, Docker, Kubernetes and GitHub Actions**
+- Currently deepening: **Linux, networking fundamentals and container orchestration**
+- Goal: every deployment fast, safe and repeatable
 
 <img src="assets/divider.svg" width="100%" alt="">
 
